@@ -1,0 +1,11 @@
+G:\tic tac toe game\bin\Debug\tic tac toe game.exe.config
+G:\tic tac toe game\bin\Debug\tic tac toe game.exe
+G:\tic tac toe game\bin\Debug\tic tac toe game.pdb
+G:\tic tac toe game\obj\Debug\tic tac toe game.csproj.AssemblyReference.cache
+G:\tic tac toe game\obj\Debug\tic_tac_toe_game.mainMenu.resources
+G:\tic tac toe game\obj\Debug\tic_tac_toe_game.Properties.Resources.resources
+G:\tic tac toe game\obj\Debug\tic tac toe game.csproj.GenerateResource.cache
+G:\tic tac toe game\obj\Debug\tic tac toe game.csproj.CoreCompileInputs.cache
+G:\tic tac toe game\obj\Debug\tic tac toe game.exe
+G:\tic tac toe game\obj\Debug\tic tac toe game.pdb
+G:\tic tac toe game\obj\Debug\tic_tac_toe_game.playGame.resources
